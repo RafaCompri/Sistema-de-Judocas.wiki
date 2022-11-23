@@ -132,6 +132,5 @@ Descrição:
 </body>
 </html>
 
-## 4.5 Requisitos detalhados de Casos de Uso
-### 4.5.1 FPIJ-App – Requisitos
-Esta seção lista todos os requisitos detalhados para FPIJ-App
+## 4.5
+

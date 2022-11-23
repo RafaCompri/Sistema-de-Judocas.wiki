@@ -172,4 +172,22 @@ E12-3 | Somente serão emitidas outras vias da carteira de filiado em casos onde
 </body>
 </html>
 
+# 5. REQUISITOS NÃO-FUNCIONAIS
+
+Este Sistema não pode demandar grande capacidade de processamento.
+
+<html>
+<body>
+<!--StartFragment-->
+
+Cód. do Requisito | Descrição
+-- | --
+E1-101 | Os formulários de cadastro, alteração e busca devem abrir em abas, para que o Secretário possa executar mais de uma tarefa (ex.: buscar os dados de um professor enquanto cadastra um novo aluno em outra aba)
+E2-101 | Os dados da busca feita antes da alteração devem ser passados para o formulário de alteração
+E4-101 | Os formulários de cadastro, alteração e busca devem abrir em abas, para que o Secretário possa executar mais de uma tarefa
+
+<!--EndFragment-->
+</body>
+</html>
+
 

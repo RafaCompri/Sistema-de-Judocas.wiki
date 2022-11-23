@@ -18,10 +18,10 @@ Durante as entrevistas foram encontrados os seguintes Stakeholders:
 
 -Os atletas e professores filiados à Federação.
 
-
- <html>
+## 1.4 Acrônimos e Abreviações
+<html>
 <body>
-<!--StartFragment--><h3 style="box-sizing: border-box; margin-top: 24px; margin-bottom: 16px; font-size: 1.25em; font-weight: var(--base-text-weight-semibold, 600); line-height: 1.25; color: rgb(201, 209, 217); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">1.4 Acrônimos e Abreviações</h3>
+<!--StartFragment-->
 
 Acrônimos/Abreviação | Termo Expandido
 -- | --
@@ -34,4 +34,103 @@ GUI | Interface Gráfica de Usuário (Graphical User Interface)
 
 <!--EndFragment-->
 </body>
-</html 
+</html>
+
+# 2 RESTRIÇÕES
+
+## 2.1 Restrições de Equipe e Processo de Desenvolvimento
+Uma restrição é o fato de a equipe ser formada por apenas dois desenvolvedores, que ficaram responsáveis tanto pela parte de projeto do sistema, quanto pela administração do banco de dados e pela implementação do sistema.
+
+## 2.2 Restrições Ambientais e de Tecnologia
+Pelo fato de a Federação não poder bancar os custos da compra de ambientes integrados para desenvolvimento e sistemas de gerenciamento de banco de dados proprietários, a implementação do sistema proposto deverá ser baseada em software livre.
+
+## 2.3 Restrições de Entrega e Implantação
+Deve-se preferencialmente optar pela utilização de um SGBD embarcado, evitando assim que o usuário tenha necessidade de instalar e configurar o mesmo além da própria instalação da aplicação.
+
+# 3. RISCOS
+
+## 3.1 Riscos Tecnológicos
+O principal risco é a migração de dados, sujeita a conflitos de generalização (quando um atributo ou classe assume valor de muitos atributos ou representa várias classes em outro banco de dados) e conflitos de tipos de dados (um tipo de dado difere de outro tipo de dado do atributo com mesmo significado em outro banco de dados). A aplicação atual é totalmente baseada no Microsoft Access que é uma tecnologia proprietária. O Sistema proposto deverá utilizar um Sistema Gerenciador de Banco de Dados (SGBD) livre que melhor se adeque ao problema. As adaptações podem representar também riscos no que diz respeito ao prazo de entrega.
+
+## 3.2 Riscos de Habilidades e Recursos
+Apesar do time de desenvolvedores ter familiaridade com Java, existe o fato de não terem antes executado migração de dados de tabelas não normalizadas.
+
+4.REQUISITOS FUNCIONAIS
+## 4.1 Funcionalidades Principais
+### 4.1.1 Características Essenciais
+
+Cadastro de Alunos (Inserção, Atualização, Busca e Deleção)
+
+Cadastro de Professores (Inserção, Atualização, Busca e Deleção)
+
+Cadastro de Entidades (Inserção, Atualização, Busca e Deleção)
+
+### 4.1.2 Características de Alto Valor
+
+Emissão de relatórios de Alunos, Entidades e Professores
+
+Emissão da Carteira de Filiado
+
+Relatório de aniversariantes do mês
+
+## 4.2 Atores
+
+<html>
+<body>
+<!--StartFragment-->
+
+Nome do Ator | Descrição
+-- | --
+Secretário | Responsável pela utilização direta do sistema, cadastrando aluno, professores, entidades e emitindo carteira de filiados.
+
+<!--EndFragment-->
+</body>
+</html>
+
+### 4.2.1 Ator: Secretário
+Esta pessoa é responsável pela utilização direta do sistema, cadastrando alunos, professores, entidades e emitindo carteira de filiados.
+
+A esta pessoa não é necessário ter um alto grau de escolaridade, bastando um grau equivalente ao Ensino Médio. Mas é preciso que tenha familiaridade com o sistema operacional Microsoft Windows, além de habilidades de digitação. Esta pessoa será treinada para utilizar o sistema.
+
+# 4.3 Casos de Uso
+- E = Essencial
+- H = Opcional (Se houver tempo)
+
+<html>
+<body>
+<!--StartFragment-->
+
+Nome do Caso de Uso | Prioridade | N° | Descrição
+-- | -- | -- | --
+Adicionar Aluno | E | 1 | Este caso de uso permite ao Secretário adicionar um novo aluno no sistema.
+Atualizar Aluno | E | 2 | Este caso de uso permite ao Secretário atualizar os dados de um aluno.
+Apagar Aluno | E | 3 | Este caso de uso permite ao Secretário apagar do sistema o registro de um aluno.
+Buscar Aluno | E | 4 | Este caso de uso permite ao Secretário buscar dados de alunos a partir de seu número de registro.
+Adicionar Professor | E | 5 | Este caso de uso permite ao Secretário adicionar um novo professor no sistema.
+Atualizar Professor | E | 6 | Este caso de uso permite ao Secretário atualizar os dados de um professor.
+Apagar Professor | E | 7 | Este caso de uso permite ao Secretário apagar do sistema o registro de um professor.
+Buscar Professor | E | 8 | Este caso de uso permite ao Secretário buscar dados de professor a partir de seu número de registro.
+Adicionar Entidade | E | 9 | Este caso de uso permite ao Secretário adicionar uma nova entidade no sistema.
+Atualizar Entidade | E | 10 | Este caso de uso permite ao Secretário atualizar os dados de uma entidade.
+Apagar Entidade | E | 11 | Este caso de uso permite ao Secretário apagar do sistema o registro de uma entidade.
+Buscar Entidade | E | 12 | Este caso de uso permite ao Secretário buscar dados de uma entidade a partir de seu CNPJ.
+
+<!--EndFragment-->
+</body>
+</html>
+
+## 4.4 Aplicações
+
+<html>
+<body>
+<!--StartFragment-->
+
+Nome da Aplicação | Descrição
+-- | --
+
+FFIJ-App | Aplicação desktop para gerenciar as transações de inserção, edição, busca e deleção de Filiados e Entidades.
+Utiliza os Casos de Uso: E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, E11, E12, H13, H14, H15.
+
+<!--EndFragment-->
+</body>
+</html>

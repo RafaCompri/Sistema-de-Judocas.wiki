@@ -94,7 +94,7 @@ A esta pessoa não é necessário ter um alto grau de escolaridade, bastando um 
 
 # 4.3 Casos de Uso
 - E = Essencial
-- H = Opcional (Se houver tempo)
+
 
 <html>
 <body>

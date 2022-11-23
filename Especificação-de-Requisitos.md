@@ -121,16 +121,17 @@ Buscar Entidade | E | 12 | Este caso de uso permite ao Secretário buscar dados 
 
 ## 4.4 Aplicações
 
-<html>
-<body>
-<!--StartFragment-->
+Nome da Aplicação:
+- FFIJ-App
 
-Nome da Aplicação | Descrição
--- | --
-
-FFIJ-App | Aplicação desktop para gerenciar as transações de inserção, edição, busca e deleção de Filiados e Entidades.
-Utiliza os Casos de Uso: E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, E11, E12, H13, H14, H15.
+Descrição:
+- Aplicação desktop para gerenciar as transações de inserção, edição, busca e deleção de Filiados e Entidades.
+- Utiliza os Casos de Uso: E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, E11, E12, H13, H14, H15.
 
 <!--EndFragment-->
 </body>
 </html>
+
+## 4.5 Requisitos detalhados de Casos de Uso
+### 4.5.1 FPIJ-App – Requisitos
+Esta seção lista todos os requisitos detalhados para FPIJ-App

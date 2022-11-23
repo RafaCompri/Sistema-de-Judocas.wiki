@@ -55,7 +55,7 @@ O principal risco é a migração de dados, sujeita a conflitos de generalizaç�
 ## 3.2 Riscos de Habilidades e Recursos
 Apesar do time de desenvolvedores ter familiaridade com Java, existe o fato de não terem antes executado migração de dados de tabelas não normalizadas.
 
-4.REQUISITOS FUNCIONAIS
+# 4.REQUISITOS FUNCIONAIS
 ## 4.1 Funcionalidades Principais
 ### 4.1.1 Características Essenciais
 
